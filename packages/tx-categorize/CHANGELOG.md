@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.0]
+
+### Uncategorized
+
+- Chore/remove legacy versions & add crowdin ([#64](https://github.com/MetaMask/tx-categorize/pull/64))
+
 ### Removed
 
 - **BREAKING:** Removed the legacy categorizers `determineTransactionMetadata` (V1), `determineTransactionMetadataV2`, `determineTransactionMetadataV3` and `determineTransactionMetadataV5`. Use `determineTransactionMetadataV6`.
@@ -113,8 +119,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Fix changelog and version: update changelog formatting and synchronize version numbers for release notes
 
-[Unreleased]: https://github.com/MetaMask/tx-categorize/compare/v2.1.6...HEAD
-[2.1.6]: https://github.com/MetaMask/tx-categorize/compare/v2.1.5...v2.1.6
+[Unreleased]: https://github.com/MetaMask/tx-categorize/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/MetaMask/tx-categorize/compare/v2.1.5...v3.0.0
 [2.1.5]: https://github.com/MetaMask/tx-categorize/compare/v2.1.4...v2.1.5
 [2.1.4]: https://github.com/MetaMask/tx-categorize/compare/v2.1.3...v2.1.4
 [2.1.3]: https://github.com/MetaMask/tx-categorize/compare/v2.1.2...v2.1.3
