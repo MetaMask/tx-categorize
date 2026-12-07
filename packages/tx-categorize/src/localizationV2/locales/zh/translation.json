@@ -48,5 +48,5 @@
   "STANDARD": "Transferred $sent_assets_0_value $sent_assets_0_ticker",
   "STANDARD_SENT": "Sent $sent_assets_0_value $sent_assets_0_ticker",
   "STANDARD_RECEIVED": "Received $received_assets_0_value $received_assets_0_ticker",
-  "DUST_ATTACK": "粉尘攻击"
+  "DUST_ATTACK": "Dust Attack"
 }
