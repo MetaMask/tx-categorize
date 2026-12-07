@@ -95,7 +95,7 @@ After the automated workflows complete:
 
 Translations are managed in Crowdin and synced by the **Crowdin Sync** workflow (`.github/workflows/crowdin.yml`). Only the English source is edited by hand.
 
-The workflow needs these repository secrets: `CROWDIN_PROJECT_ID`, `CROWDIN_PERSONAL_TOKEN` and `METAMASKBOT_CROWDIN_TOKEN` (a token that can push branches and open pull requests). Its file mapping is in `crowdin.yml` at the repository root.
+The workflow needs these repository secrets: `CROWDIN_PROJECT_ID` and `CROWDIN_PERSONAL_TOKEN`. It uses the built-in `GITHUB_TOKEN` to push its branch and open the pull request. Its file mapping is in `crowdin.yml` at the repository root.
 
 Before a release that changes any English label:
 
