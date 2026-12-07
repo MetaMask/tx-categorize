@@ -764,8 +764,11 @@ const determinants: DeterminantMap = {
       priority: 105,
     },
     {
-      // Monad subscription treasury, padded.
-      hash: '0x00000000000000000000000015dac0bc513d89d54dd14f476e4bcb4cd7eed2ea',
+      // Monad subscription treasuries, padded.
+      hashes: [
+        '0x00000000000000000000000015dac0bc513d89d54dd14f476e4bcb4cd7eed2ea', // dev
+        '0x000000000000000000000000645ef8bc3d2d74bbe1605f484c9053456c3197e0', // prod
+      ],
       name: PAYMENT,
       protocol: 'METAMASK_SUBSCRIPTION',
       priority: 105,
