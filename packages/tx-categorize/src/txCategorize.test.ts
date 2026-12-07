@@ -192,9 +192,35 @@ describe('#txCategorizeV6', () => {
   })
 
   it.each([
-    ['payment', Language.en, 'MetaMask Subscription Payment'],
-    ['refund', Language.de, 'MetaMask Subscription Refund'],
-  ] as const)('labels a subscription %s', async (direction, language, label) => {
+    [
+      'dev',
+      'payment',
+      '0x00000000000000000000000015dac0bc513d89d54dd14f476e4bcb4cd7eed2ea',
+      Language.en,
+      'MetaMask Subscription Payment',
+    ],
+    [
+      'dev',
+      'refund',
+      '0x00000000000000000000000015dac0bc513d89d54dd14f476e4bcb4cd7eed2ea',
+      Language.de,
+      'MetaMask Subscription Refund',
+    ],
+    [
+      'prod',
+      'payment',
+      '0x000000000000000000000000645ef8bc3d2d74bbe1605f484c9053456c3197e0',
+      Language.en,
+      'MetaMask Subscription Payment',
+    ],
+    [
+      'prod',
+      'refund',
+      '0x000000000000000000000000645ef8bc3d2d74bbe1605f484c9053456c3197e0',
+      Language.de,
+      'MetaMask Subscription Refund',
+    ],
+  ] as const)('labels a %s subscription %s', async (_env, direction, treasuryTopic, language, label) => {
     if (language !== Language.en) await initializeI18nextV2(language)
     const txHash = txTestCases.ERC_20_TRANSFER
     const { data } = await getTxWithLogsFromPrimitives(txHash)
@@ -202,7 +228,6 @@ describe('#txCategorizeV6', () => {
     const [transfer] = data.valueTransfers
     if (!log || !transfer) throw new Error('ERC-20 fixture is missing its transfer')
 
-    const treasuryTopic = '0x00000000000000000000000015dac0bc513d89d54dd14f476e4bcb4cd7eed2ea'
     const treasury = `0x${treasuryTopic.slice(-40)}`
     const isPayment = direction === 'payment'
     const topics = [...log.topics]
